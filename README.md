@@ -27,7 +27,7 @@ The Student Result Management System is a web-based application developed to eff
 
 ---
 
-## STEPS TO RUN CODEBIND TECHNOLOGIES PROJECT FILES
+## STEPS TO THE PROJECT FILES
 
 Go to either:  
 `C:\xampp\htdocs\Online-Food-Order` **or**  
